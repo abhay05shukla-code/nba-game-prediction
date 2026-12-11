@@ -9,25 +9,26 @@ The models compared are Logistic Regression and Random Forest. Both are evaluate
 ## Project structure
 
 ```text
-nba_project/
-├── data/
-│   ├── games_clean.csv
-│   └── teams.csv
-├── database/
-│   ├── schema.sql
-│   └── analysis_queries.sql
-├── results/
-│   ├── engineered_features.csv
-│   ├── feature_importance.csv
-│   ├── feature_importance.png
-│   ├── logistic_regression_confusion_matrix.png
-│   ├── model_comparison.png
-│   ├── model_metrics.csv
-│   ├── random_forest_confusion_matrix.png
-│   └── test_predictions.csv
-├── train_models.py
-├── requirements.txt
-└── README.md
+nba-game-prediction/
+├── README.md
+└── nba_project/
+    ├── data/
+    │   ├── games_clean.csv
+    │   └── teams.csv
+    ├── database/
+    │   ├── schema.sql
+    │   └── analysis_queries.sql
+    ├── results/
+    │   ├── engineered_features.csv
+    │   ├── feature_importance.csv
+    │   ├── feature_importance.png
+    │   ├── logistic_regression_confusion_matrix.png
+    │   ├── model_comparison.png
+    │   ├── model_metrics.csv
+    │   ├── random_forest_confusion_matrix.png
+    │   └── test_predictions.csv
+    ├── train_models.py
+    └── requirements.txt
 ```
 
 ## Data source and cleaning
