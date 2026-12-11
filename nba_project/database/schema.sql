@@ -1,5 +1,5 @@
 -- PostgreSQL schema for the NBA prediction project.
--- Run this in pgAdmin's Query Tool before importing the CSV files.
+
 
 CREATE TABLE IF NOT EXISTS teams (
     team_id BIGINT PRIMARY KEY,
@@ -41,6 +41,3 @@ CREATE TABLE IF NOT EXISTS games (
     CHECK (home_team_id <> visitor_team_id)
 );
 
--- After importing the CSVs through pgAdmin, verify the database:
--- SELECT COUNT(*) FROM teams; -- expected: 30
--- SELECT COUNT(*) FROM games; -- expected: 29627
