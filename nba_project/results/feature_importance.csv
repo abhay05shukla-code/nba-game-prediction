@@ -1,0 +1,14 @@
+,importance
+away_prior_games,0.0005329744749390444
+home_prior_games,0.0005665424077350527
+home_rest_days,0.03532172015684757
+away_rest_days,0.03673561921277946
+rest_days_diff,0.03995395929585174
+away_recent_win_pct,0.044905438199558695
+home_recent_win_pct,0.05232044692001606
+away_prior_away_win_pct,0.07162765234221896
+home_prior_home_win_pct,0.08059118716337521
+recent_win_pct_diff,0.0842174075331839
+away_recent_point_diff,0.16339220776585342
+home_recent_point_diff,0.1706042476860266
+recent_point_diff_gap,0.21923059684161436
